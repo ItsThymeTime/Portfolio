@@ -5989,6 +5989,11 @@ textarea.form-control-lg {
   color: #000;
 }
 
+#carouselExampleCaptions .carousel-item img {
+  height: 60vh;
+  object-fit: cover;
+}
+
 .spinner-grow,
 .spinner-border {
   display: inline-block;
