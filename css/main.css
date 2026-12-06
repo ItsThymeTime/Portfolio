@@ -5994,6 +5994,18 @@ textarea.form-control-lg {
   object-fit: cover;
 }
 
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next {
+  bottom: auto;
+  height: 60vh;
+}
+
+#carouselExampleCaptions .carousel-indicators {
+  bottom: auto;
+  top: 60vh;
+  transform: translateY(-100%);
+}
+
 .spinner-grow,
 .spinner-border {
   display: inline-block;
