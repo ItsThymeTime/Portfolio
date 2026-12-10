@@ -5994,6 +5994,11 @@ textarea.form-control-lg {
   object-fit: cover;
 }
 
+/* Show the whole image (no cropping) for screenshots whose content reaches the edges */
+#carouselExampleCaptions .carousel-item img.carousel-img-contain {
+  object-fit: contain;
+}
+
 #carouselExampleCaptions .carousel-control-prev,
 #carouselExampleCaptions .carousel-control-next {
   bottom: auto;
