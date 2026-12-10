@@ -5989,25 +5989,30 @@ textarea.form-control-lg {
   color: #000;
 }
 
+/* Every slide image uses the same 1296x719 (~16:9) frame, matching FinanceApp.png.
+   The carousel's width is capped so the image is never taller than ~60vh. */
+#carouselExampleCaptions {
+  --carousel-img-ratio: calc(719 / 1296);
+  container-type: inline-size;
+  max-width: calc(60vh / var(--carousel-img-ratio) + var(--bs-gutter-x));
+}
+
 #carouselExampleCaptions .carousel-item img {
-  height: 60vh;
+  aspect-ratio: 1296 / 719;
+  height: auto;
   object-fit: cover;
 }
 
-/* Show the whole image (no cropping) for screenshots whose content reaches the edges */
-#carouselExampleCaptions .carousel-item img.carousel-img-contain {
-  object-fit: contain;
-}
-
+/* Controls and indicators sit over the image only, not the caption text */
 #carouselExampleCaptions .carousel-control-prev,
 #carouselExampleCaptions .carousel-control-next {
   bottom: auto;
-  height: 60vh;
+  height: calc(100cqw * var(--carousel-img-ratio));
 }
 
 #carouselExampleCaptions .carousel-indicators {
   bottom: auto;
-  top: 60vh;
+  top: calc(100cqw * var(--carousel-img-ratio));
   transform: translateY(-100%);
 }
 
