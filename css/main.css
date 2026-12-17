@@ -10852,16 +10852,9 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
-.bg-image-full {
-  background-repeat: no-repeat;
-  background-attachment: scroll;
-  background-position: center;
-  background-size: cover;
-}
 .headshot {
   width: 208px;
   height: 208px;
-  object-fit: cover;
 }
 .project-link {
   color: inherit;
