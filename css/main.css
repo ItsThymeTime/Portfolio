@@ -10858,3 +10858,17 @@ textarea.form-control-lg {
   background-position: center;
   background-size: cover;
 }
+.headshot {
+  width: 208px;
+  height: 208px;
+  object-fit: cover;
+}
+.project-link {
+  color: inherit;
+  text-decoration: none;
+}
+.project-link:hover,
+.project-link:focus-visible {
+  color: inherit;
+  text-decoration: underline;
+}
